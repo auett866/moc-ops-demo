@@ -2,7 +2,8 @@
 
 **AI-powered HQ operations platform for multi-store coffee chains**
 
-🔗 Live demo: https://moc-customer-demo.onrender.com/
+🔗 Live demo: https://moc-customer-demo.onrender.com/  
+🔑 Demo login (guest account, mock data only): username `customer_demo` · password `9221f608fecf62ba5bf5dcbae229824c0501`  
 👤 Built by [Changyang Dai](https://x.com/daiai866), Founder of LinkGo.AI (Hangzhou, China)
 
 ---
